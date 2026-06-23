@@ -1,6 +1,8 @@
 [submodule "prowide-core"]
 	path = prowide-core
 	url = https://github.com/blitzy-public-samples/prowide-core.git
+    branch = main
 [submodule "prowide-iso20022"]
 	path = prowide-iso20022
 	url = https://github.com/blitzy-public-samples/prowide-iso20022.git
+    branch = main
